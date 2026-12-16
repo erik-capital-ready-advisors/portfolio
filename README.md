@@ -4,8 +4,6 @@ I direct AI-built systems for small businesses. I write the specs, set the scope
 
 I’ve spent about twelve years in customer-facing technical roles at two enterprise software vendors, where I did pre-sales demos, installation, end user training, launch and technical support and debugging.
 
-Status words used below: **live** (running for a real user), **delivered** (handed over and accepted), **built** (works, tested, not yet in front of a customer), **demo** (works for show only).
-
 ---
 
 ## How I run a build
