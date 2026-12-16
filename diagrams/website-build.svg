@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 262" width="980" height="262" role="img" aria-label="How I build a website: spec first, copy approved before any build">
+<rect width="980" height="262" rx="10" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker></defs>
+<text x="20" y="28" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:15px;font-weight:600" fill="#1f2937">How I build a website: spec first, copy approved before any build</text>
+<rect x="20" y="60" width="140" height="92" rx="8" fill="#eef2ff" stroke="#6b7280"/>
+<text x="90.0" y="74.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">1. Discovery</text>
+<text x="90.0" y="92.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">brand, audience,</text>
+<text x="90.0" y="110.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">competitors; audit</text>
+<text x="90.0" y="128.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">existing site and</text>
+<text x="90.0" y="146.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">documents</text>
+<line x1="160" y1="106" x2="182" y2="106" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="182" y="60" width="140" height="92" rx="8" fill="#eef2ff" stroke="#6b7280"/>
+<text x="252.0" y="74.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">2. Structure and</text>
+<text x="252.0" y="92.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">design system</text>
+<text x="252.0" y="110.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">site map, sections,</text>
+<text x="252.0" y="128.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">colors, type,</text>
+<text x="252.0" y="146.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">components</text>
+<line x1="322" y1="106" x2="344" y2="106" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="344" y="60" width="140" height="92" rx="8" fill="#eef2ff" stroke="#6b7280"/>
+<text x="414.0" y="74.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">3. Copy</text>
+<text x="414.0" y="92.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">every page written</text>
+<text x="414.0" y="110.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">from the intake,</text>
+<text x="414.0" y="128.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">in a document</text>
+<text x="414.0" y="146.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">the client reads</text>
+<line x1="484" y1="106" x2="506" y2="106" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="506" y="60" width="140" height="92" rx="8" fill="#fff7ed" stroke="#6b7280"/>
+<text x="576.0" y="74.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">4. Client approval</text>
+<text x="576.0" y="92.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">hard gate: no design</text>
+<text x="576.0" y="110.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">prompts or build</text>
+<text x="576.0" y="128.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">until the copy is</text>
+<text x="576.0" y="146.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">signed off</text>
+<line x1="646" y1="106" x2="668" y2="106" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="668" y="60" width="140" height="92" rx="8" fill="#e0e7ff" stroke="#6b7280"/>
+<text x="738.0" y="74.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">5. Build</text>
+<text x="738.0" y="92.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">responsive and motion</text>
+<text x="738.0" y="110.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">specs first, then</text>
+<text x="738.0" y="128.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">components and</text>
+<text x="738.0" y="146.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">pages</text>
+<line x1="808" y1="106" x2="830" y2="106" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="830" y="60" width="130" height="92" rx="8" fill="#ecfdf5" stroke="#6b7280"/>
+<text x="895.0" y="74.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">6. QA and launch</text>
+<text x="895.0" y="92.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">automated fix loops,</text>
+<text x="895.0" y="110.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">then my review</text>
+<text x="895.0" y="128.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">and the client</text>
+<text x="895.0" y="146.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">walkthrough</text>
+<text x="20" y="190" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-style:italic" fill="#6b7280">Each step starts only after the one before it is approved. Existing brand, reference sites and client documents change which steps run.</text>
+<text x="20" y="212" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-style:italic" fill="#6b7280">Approved copy is never silently re-edited: a later change is logged as a deliberate divergence.</text>
+<text x="20" y="234" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-style:italic" fill="#6b7280">The six stages group a 20-step workflow.</text>
+</svg>

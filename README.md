@@ -41,7 +41,17 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 ---
 
-## 2. Shop Agent Template - an inbox agent for HVAC and plumbing shops
+## 2. A marketing website with a publishing area, for a cybersecurity firm
+
+**Status: delivered and live.**
+
+![How a website build runs: discovery, structure, copy, client approval, build, QA and launch](diagrams/website-build.svg)
+
+**What I did.** I ran the build through my 20-step website process, from intake to launch. The client's brand, audience and competitors came first, then the site structure and design system, then every page's copy in a document the client read and approved before any build started. AI agents built the components and pages from those approved specs under my direction, and ran automated fix loops. I reviewed the result and walked the client through it before launch. The client now publishes new posts on their own from a private area of the site.
+
+---
+
+## 3. Shop Agent Template - an inbox agent for HVAC and plumbing shops
 
 **Status: built (local), fake-mail sandbox running in the cloud. No real mailbox, no customer yet. Pilot targeted for January 2027.**
 
@@ -62,7 +72,7 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 ---
 
-## 3. Delivery Ledger - tracking agent-built work
+## 4. Delivery Ledger - tracking agent-built work
 
 **Status: built and shipped to production for my own use; its database is currently paused.**
 
@@ -78,7 +88,7 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 ---
 
-## 4. The agent fleet behind the work
+## 5. The agent fleet behind the work
 
 My recent builds, including Shop Agent Template and Delivery Ledger, come from a fleet of AI agents that I run. The code stays private because it is the tool I deliver with. Here is what it does and what it has caught.
 
@@ -93,7 +103,7 @@ My recent builds, including Shop Agent Template and Delivery Ledger, come from a
 
 ---
 
-## 5. Small tools, public code
+## 6. Small tools, public code
 
 - **[time-tracker](https://github.com/erik-capital-ready-advisors/time-tracker)** - a local-first attention tracker: a Node engine, a Chrome extension and a React dashboard. Built to show where a person running several businesses actually spends their time. Built, tested, public.
 - **[dev-fest-session-scheduler](https://github.com/erik-capital-ready-advisors/dev-fest-session-scheduler)** - "Backtime," a run-of-show timing tool where the arithmetic is verified in the terminal before any interface exists. Has a one-file offline version for venues with locked-down networks.
