@@ -51,7 +51,15 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 ---
 
-## 3. Shop Agent Template - an inbox agent for HVAC and plumbing shops
+## 3. A platform for a client
+
+**Status: in progress. First milestone delivered and accepted; the fourth is with the client for review (as of 2026-12-16). Not yet launched.**
+
+**My role.** I turned the client's brief into a written spec and a priced milestone plan, each milestone with its own acceptance criteria and review window. AI agents write the code under my direction; I do not write it by hand. I run QA: a test-case workbook tied to the acceptance criteria, plus hand checks on what no agent can reach, such as anything behind a sign-in and the data on the live site. Scope changes go through numbered written change requests that amend the spec. The code lives in the client's own repository, and the client receives an end-user guide at handover.
+
+---
+
+## 4. Shop Agent Template - an inbox agent for HVAC and plumbing shops
 
 **Status: built (local), fake-mail sandbox running in the cloud. No real mailbox, no customer yet. Pilot targeted for January 2027.**
 
@@ -72,7 +80,7 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 ---
 
-## 4. Delivery Ledger - tracking agent-built work
+## 5. Delivery Ledger - tracking agent-built work
 
 **Status: built and shipped to production for my own use; its database is currently paused.**
 
@@ -88,7 +96,7 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 ---
 
-## 5. The agent fleet behind the work
+## 6. The agent fleet behind the work
 
 My recent builds, including Shop Agent Template and Delivery Ledger, come from a fleet of AI agents that I run. The code stays private because it is the tool I deliver with. Here is what it does and what it has caught.
 
@@ -105,7 +113,7 @@ My recent builds, including Shop Agent Template and Delivery Ledger, come from a
 
 ---
 
-## 6. Small tools, public code
+## 7. Small tools, public code
 
 - **[time-tracker](https://github.com/erik-capital-ready-advisors/time-tracker)** - a local-first attention tracker: a Node engine, a Chrome extension and a React dashboard. Built to show where a person running several businesses actually spends their time. Built, tested, public.
 - **[dev-fest-session-scheduler](https://github.com/erik-capital-ready-advisors/dev-fest-session-scheduler)** - "Backtime," a run-of-show timing tool where the arithmetic is verified in the terminal before any interface exists. Has a one-file offline version for venues with locked-down networks.
