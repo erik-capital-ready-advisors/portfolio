@@ -1,8 +1,8 @@
 # Erik Meltzer - Case Studies
 
-I direct AI-built systems for small businesses. I write the specs, set the scope, run QA and hand the work over. AI agents write the code under my direction and review; I do not write it by hand. Below are short write-ups of work I have delivered or built. I leave client names out unless the client has cleared them.
+I direct AI-built systems for small businesses. I write the specs, set the scope, run QA and hand the work over. AI agents write the code under my direction and review. Below are short write-ups of work I have delivered or built. I’ve excluded client names due to NDA requirements.
 
-About twelve years in customer-facing technical roles at two software vendors, pre-sales demos a recurring part of both.
+I’ve spent about twelve years in customer-facing technical roles at two enterprise software vendors, where I did pre-sales demos, installation, end user training, launch and technical support and debugging.
 
 Status words used below: **live** (running for a real user), **delivered** (handed over and accepted), **built** (works, tested, not yet in front of a customer), **demo** (works for show only).
 
