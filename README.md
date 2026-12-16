@@ -10,7 +10,7 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 ## How I run a build
 
-![The five steps of a build: intake, approval, build, verify, handover](diagrams/build-method.svg)
+![The five steps of a build: intake, approval, build, verify, handover](diagrams/build-method-animated.svg)
 
 1. **Intake.** I turn the client's raw material (recordings, existing prompts, written briefs, a prototype) into a written spec the client can read and approve. The spec lists every outside service the build touches.
 2. **Approval.** The client approves the spec and the design before any build starts. I declare the security posture in the spec instead of leaving it for the agents to invent.
