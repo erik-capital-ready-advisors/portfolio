@@ -51,7 +51,7 @@ I’ve spent about twelve years in customer-facing technical roles at two enterp
 
 ## 3. A platform for a client
 
-**Status: in progress. First milestone delivered and accepted; the fourth is with the client for review (as of 2026-12-16). Not yet launched.**
+**Status: in progress. One milestone delivered and accepted; three more are with the client for review (as of 2026-12-16). Not yet launched.**
 
 **My role.** I turned the client's brief into a written spec and a priced milestone plan, each milestone with its own acceptance criteria and review window. AI agents write the code under my direction; I do not write it by hand. I run QA: a test-case workbook tied to the acceptance criteria, plus hand checks on what no agent can reach, such as anything behind a sign-in and the data on the live site. Scope changes go through numbered written change requests that amend the spec. The code lives in the client's own repository, and the client receives an end-user guide at handover.
 
