@@ -8,9 +8,23 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 ---
 
+## How I run a build
+
+![The five steps of a build: intake, approval, build, verify, handover](diagrams/build-method.svg)
+
+1. **Intake.** I turn the client's raw material (recordings, existing prompts, written briefs, a prototype) into a written spec the client can read and approve. The spec lists every outside service the build touches.
+2. **Approval.** The client approves the spec and the design before any build starts. I declare the security posture in the spec instead of leaving it for the agents to invent.
+3. **Build.** Work goes in priced milestones, one at a time. Any scope change becomes a written change request that amends the spec.
+4. **Verify.** I write the acceptance criteria and a test for each. Then I check by hand what no agent can reach, such as anything behind a sign-in.
+5. **Handover.** The client receives the repository and an end-user guide. Client-facing documents live in the client's own shared folder and the code lives in the repository, one copy of each, so nothing drifts.
+
+---
+
 ## 1. Driver-application filing automation for a logistics company
 
 **Status: live, delivered.**
+
+![How an application is filed, and how a stall raises an alert](diagrams/filing.svg)
 
 **Problem.** The company's driver applications had stopped reaching its background-check system. Recruiters were re-keying applicants by hand.
 
@@ -31,6 +45,8 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 **Status: built (local), fake-mail sandbox running in the cloud. No real mailbox, no customer yet. Pilot targeted for January 2027.**
 
+![What the inbox agent can and cannot do with a shop's mailbox](diagrams/inbox-agent.svg)
+
 **Problem.** Small HVAC and plumbing shops run on one shared mailbox. Customers, suppliers, warranty claims and billing notices all land together, and deadlines get missed.
 
 **What it does.** Sorts the shared mailbox into Customers, Suppliers, Warranty, Billing and Junk, plus a "Needs a person" label. It matches backorders to jobs, flags warranty and billing deadlines, drafts routine replies, and sends a 7:30 AM summary.
@@ -50,6 +66,8 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 **Status: built and shipped to production for my own use; its database is currently paused.**
 
+![What the Delivery Ledger tracks and what it shows](diagrams/ledger.svg)
+
 **Problem.** When AI agents build software across many milestones, it is easy to lose track of which requirement has a test, which defect is open, and what a change request did to the plan.
 
 **What it does.** A web app that holds requirements, test cases, defects, milestones and change requests for a build, and shows what is covered and what is not. Sign-in uses two-factor authentication, and an anonymous visitor sees nothing.
@@ -60,7 +78,22 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 ---
 
-## 4. Small tools, public code
+## 4. The agent fleet behind the work
+
+My recent builds, including Shop Agent Template and Delivery Ledger, come from a fleet of AI agents that I run. The code stays private because it is the tool I deliver with. Here is what it does and what it has caught.
+
+**What it does.** It takes a spec the client has approved and builds it in small batches. Independent reviewers who did not write the code then check the result. One boots the application and sends real requests to every screen and endpoint. One checks each security boundary. One checks the build against the spec.
+
+**What it has caught on real builds.**
+- An application whose test suite was green while its primary endpoint failed on every real request.
+- Two-factor sign-in that the web app enforced and that anyone could skip by calling the database directly.
+- Screens behind a sign-in that no agent could reach, so the tests never touched them and stayed green.
+
+**Its limits, which I plan around.** Passing tests are not proof: the first and third findings above survived a green test suite. Anything behind a sign-in gets a human check before I call a milestone done. The fleet has never run its own deployment step, so I check deployment myself.
+
+---
+
+## 5. Small tools, public code
 
 - **[time-tracker](https://github.com/erik-capital-ready-advisors/time-tracker)** - a local-first attention tracker: a Node engine, a Chrome extension and a React dashboard. Built to show where a person running several businesses actually spends their time. Built, tested, public.
 - **[dev-fest-session-scheduler](https://github.com/erik-capital-ready-advisors/dev-fest-session-scheduler)** - "Backtime," a run-of-show timing tool where the arithmetic is verified in the terminal before any interface exists. Has a one-file offline version for venues with locked-down networks.

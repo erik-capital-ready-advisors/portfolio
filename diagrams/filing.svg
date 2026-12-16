@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Driver-application filing: how an application moves, and what happens when it stops">
+<rect width="900" height="300" rx="10" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker></defs>
+<text x="20" y="28" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:15px;font-weight:600" fill="#1f2937">Driver-application filing: how an application moves, and what happens when it stops</text>
+<rect x="20" y="50" width="170" height="64" rx="8" fill="#eef2ff" stroke="#6b7280"/>
+<text x="105.0" y="77.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Application arrives</text>
+<text x="105.0" y="95.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">from a driver</text>
+<line x1="190" y1="82" x2="235" y2="82" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="235" y="50" width="190" height="64" rx="8" fill="#fff7ed" stroke="#6b7280"/>
+<text x="330.0" y="77.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Already entered</text>
+<text x="330.0" y="95.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">by a recruiter?</text>
+<line x1="425" y1="70" x2="500" y2="66" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="462.5" y="62.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:12px" fill="#6b7280">yes</text>
+<rect x="500" y="44" width="190" height="46" rx="8" fill="#f3f4f6" stroke="#6b7280"/>
+<text x="595.0" y="62.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Skip: no second</text>
+<text x="595.0" y="80.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">check bought</text>
+<line x1="425" y1="94" x2="500" y2="128" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="462.5" y="105.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:12px" fill="#6b7280">no</text>
+<rect x="500" y="108" width="380" height="64" rx="8" fill="#ecfdf5" stroke="#6b7280"/>
+<text x="690.0" y="135.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Filed to the right terminal</text>
+<text x="690.0" y="153.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">in the background-check system</text>
+<rect x="20" y="200" width="170" height="64" rx="8" fill="#eef2ff" stroke="#6b7280"/>
+<text x="105.0" y="227.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Monitor watches</text>
+<text x="105.0" y="245.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">the filing run</text>
+<line x1="190" y1="232" x2="235" y2="232" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="235" y="200" width="190" height="64" rx="8" fill="#fff7ed" stroke="#6b7280"/>
+<text x="330.0" y="227.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Silent for more</text>
+<text x="330.0" y="245.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">than 30 minutes?</text>
+<line x1="425" y1="232" x2="500" y2="232" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="462.5" y="226.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:12px" fill="#6b7280">yes</text>
+<rect x="500" y="200" width="380" height="64" rx="8" fill="#ecfdf5" stroke="#6b7280"/>
+<text x="690.0" y="227.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Alert emailed to a role account</text>
+<text x="690.0" y="245.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">push notification on the owner&#x27;s phone</text>
+<text x="20" y="290" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-style:italic" fill="#6b7280">The 30-minute window was set from measured run times.</text>
+</svg>
