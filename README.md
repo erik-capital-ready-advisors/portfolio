@@ -57,7 +57,24 @@ I’ve spent about twelve years in customer-facing technical roles at two enterp
 
 ---
 
-## 4. Shop Agent Template - an inbox agent for HVAC and plumbing shops
+## 4. A script-writing platform for a content founder
+
+**Status: delivered and in use by the client.**
+
+**Problem.** A founder who posts short videos every day needed scripts that sounded like him. The tools he had tried produced scripts he hated.
+
+**What I did.** I took over an existing codebase and directed the work for 22 days: 100 of the repository's 144 commits, under my direction, with AI agents writing the code. The platform scrapes competitor reels, ranks them against each account's own normal performance, matches hooks by meaning from a 405-hook library, and drafts scripts in the founder's voice. He rates every batch himself, and nothing ships to production on a model judge's say-so.
+
+**Decisions that were mine.**
+- **The client's ratings are the quality gate, not a model's score.** An automated judge proved too noisy, with swings of one to two points per batch, so a change to the script writer ships only after the founder rates a batch at 4.0 or better.
+- **Rank each reel against its own account.** A small account's breakout should not be buried under a big account's average post.
+- **Check the scorer against his taste.** An audit found the automated hook scorer ranked hooks the opposite way from the founder's own ratings. I had it re-tuned against 25 hooks he had rated himself, so its scores now follow his taste.
+
+**Evidence.** His average rating of new drafts moved from about 2.5 to 4.0 out of 5. The test suite grew from 93 to 191 tests. The client has hired me four more times since.
+
+---
+
+## 5. Shop Agent Template - an inbox agent for HVAC and plumbing shops
 
 **Status: built (local), fake-mail sandbox running in the cloud. No real mailbox, no customer yet. Pilot targeted for January 2027.**
 
@@ -78,7 +95,7 @@ I’ve spent about twelve years in customer-facing technical roles at two enterp
 
 ---
 
-## 5. Delivery Ledger - tracking agent-built work
+## 6. Delivery Ledger - tracking agent-built work
 
 **Status: built and shipped to production for my own use; its database is currently paused.**
 
@@ -94,7 +111,7 @@ I’ve spent about twelve years in customer-facing technical roles at two enterp
 
 ---
 
-## 6. The agent fleet behind the work
+## 7. The agent fleet behind the work
 
 My recent builds, including Shop Agent Template and Delivery Ledger, come from a fleet of AI agents that I run. The code stays private because it is the tool I deliver with. Here is what it does and what it has caught.
 
@@ -111,7 +128,7 @@ My recent builds, including Shop Agent Template and Delivery Ledger, come from a
 
 ---
 
-## 7. Small tools, public code
+## 8. Small tools, public code
 
 - **[time-tracker](https://github.com/erik-capital-ready-advisors/time-tracker)** - a local-first attention tracker: a Node engine, a Chrome extension and a React dashboard. Built to show where a person running several businesses actually spends their time. Built, tested, public.
 - **[dev-fest-session-scheduler](https://github.com/erik-capital-ready-advisors/dev-fest-session-scheduler)** - "Backtime," a run-of-show timing tool where the arithmetic is verified in the terminal before any interface exists. Has a one-file offline version for venues with locked-down networks.
