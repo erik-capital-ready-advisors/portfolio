@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="The agent fleet: independent review, then a human check">
+<rect width="1000" height="300" rx="10" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7280"/></marker></defs>
+<text x="20" y="28" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:15px;font-weight:600" fill="#1f2937">The agent fleet: independent review, then a human check</text>
+<rect x="20" y="112" width="130" height="72" rx="8" fill="#eef2ff" stroke="#6b7280"/>
+<text x="85.0" y="134.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Approved spec</text>
+<text x="85.0" y="152.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">signed off by</text>
+<text x="85.0" y="170.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">the client</text>
+<line x1="150" y1="148" x2="180" y2="148" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="180" y="112" width="140" height="72" rx="8" fill="#e0e7ff" stroke="#6b7280"/>
+<text x="250.0" y="134.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Build</text>
+<text x="250.0" y="152.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">agents work in</text>
+<text x="250.0" y="170.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">small batches</text>
+<line x1="320" y1="148" x2="365" y2="76" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="320" y1="148" x2="365" y2="148" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="320" y1="148" x2="365" y2="220" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="365" y="44" width="220" height="64" rx="8" fill="#fff7ed" stroke="#6b7280"/>
+<text x="475.0" y="62.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Runtime check</text>
+<text x="475.0" y="80.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">boots the app, sends real</text>
+<text x="475.0" y="98.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">requests to every endpoint</text>
+<rect x="365" y="116" width="220" height="64" rx="8" fill="#fff7ed" stroke="#6b7280"/>
+<text x="475.0" y="134.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Boundary check</text>
+<text x="475.0" y="152.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">each security boundary,</text>
+<text x="475.0" y="170.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">including the database</text>
+<rect x="365" y="188" width="220" height="64" rx="8" fill="#fff7ed" stroke="#6b7280"/>
+<text x="475.0" y="206.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Spec check</text>
+<text x="475.0" y="224.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">the build compared to</text>
+<text x="475.0" y="242.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">the approved spec</text>
+<line x1="585" y1="76" x2="625" y2="148" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="585" y1="148" x2="625" y2="148" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="585" y1="220" x2="625" y2="148" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="625" y="112" width="140" height="72" rx="8" fill="#eef2ff" stroke="#6b7280"/>
+<text x="695.0" y="134.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">Fix</text>
+<text x="695.0" y="152.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">a different reviewer</text>
+<text x="695.0" y="170.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">re-checks each fix</text>
+<line x1="765" y1="148" x2="795" y2="148" stroke="#6b7280" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="795" y="112" width="185" height="72" rx="8" fill="#ecfdf5" stroke="#6b7280"/>
+<text x="887.5" y="134.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:600" fill="#1f2937">My checks</text>
+<text x="887.5" y="152.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">sign-in screens by hand;</text>
+<text x="887.5" y="170.0" text-anchor="middle" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:13px;font-weight:400" fill="#1f2937">I check deployment</text>
+<text x="20" y="282" style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;font-size:12px;font-style:italic" fill="#6b7280">The reviewers did not write the code. A green test suite is not treated as proof.</text>
+</svg>

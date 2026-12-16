@@ -92,6 +92,8 @@ Status words used below: **live** (running for a real user), **delivered** (hand
 
 My recent builds, including Shop Agent Template and Delivery Ledger, come from a fleet of AI agents that I run. The code stays private because it is the tool I deliver with. Here is what it does and what it has caught.
 
+![How the agent fleet builds from an approved spec, is reviewed by independent checks, and gets a human check](diagrams/fleet.svg)
+
 **What it does.** It takes a spec the client has approved and builds it in small batches. Independent reviewers who did not write the code then check the result. One boots the application and sends real requests to every screen and endpoint. One checks each security boundary. One checks the build against the spec.
 
 **What it has caught on real builds.**
